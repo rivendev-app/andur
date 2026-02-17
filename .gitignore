@@ -1,0 +1,17 @@
+# Node
+node_modules/
+dist/
+npm-debug.log*
+
+# OS
+.DS_Store
+
+# Andur Local Data
+.env
+andur.config.js
+.andur-fixes.json
+.andur-usage.json
+
+# IDE
+.vscode/
+.idea/

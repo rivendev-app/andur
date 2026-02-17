@@ -1,0 +1,604 @@
+0 verbose cli /Users/pedroafonso/.nvm/versions/node/v22.14.0/bin/node /Users/pedroafonso/.nvm/versions/node/v22.14.0/bin/npm
+1 info using npm@10.9.2
+2 info using node@v22.14.0
+3 silly config load:file:/Users/pedroafonso/.nvm/versions/node/v22.14.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/pedroafonso/Documents/Projects/Personal/Rivendev/new-relic-jules/.npmrc
+5 silly config load:file:/Users/pedroafonso/.npmrc
+6 silly config load:file:/Users/pedroafonso/.nvm/versions/node/v22.14.0/etc/npmrc
+7 verbose title npm install commander chalk dotenv inquirer zod axios
+8 verbose argv "install" "--cache" "./.npm-cache" "commander" "chalk" "dotenv" "inquirer" "zod" "axios"
+9 verbose logfile logs-max:10 dir:/Users/pedroafonso/Documents/Projects/Personal/Rivendev/new-relic-jules/.npm-cache/_logs/2026-02-17T10_54_48_000Z-
+10 verbose logfile /Users/pedroafonso/Documents/Projects/Personal/Rivendev/new-relic-jules/.npm-cache/_logs/2026-02-17T10_54_48_000Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest commander@*
+15 silly packumentCache full:https://registry.npmjs.org/commander cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/npm 268ms
+17 http fetch GET 200 https://registry.npmjs.org/commander 393ms (cache miss)
+18 silly packumentCache full:https://registry.npmjs.org/commander set size:undefined disposed:false
+19 silly fetch manifest chalk@*
+20 silly packumentCache full:https://registry.npmjs.org/chalk cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/chalk 726ms (cache miss)
+22 silly packumentCache full:https://registry.npmjs.org/chalk set size:undefined disposed:false
+23 silly fetch manifest dotenv@*
+24 silly packumentCache full:https://registry.npmjs.org/dotenv cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/dotenv 694ms (cache miss)
+26 silly packumentCache full:https://registry.npmjs.org/dotenv set size:undefined disposed:false
+27 silly fetch manifest inquirer@*
+28 silly packumentCache full:https://registry.npmjs.org/inquirer cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/inquirer 447ms (cache miss)
+30 silly packumentCache full:https://registry.npmjs.org/inquirer set size:undefined disposed:false
+31 silly fetch manifest @types/node@^25.2.3
+32 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+33 http fetch GET 200 https://registry.npmjs.org/@types%2fnode 1012ms (cache miss)
+34 silly packumentCache full:https://registry.npmjs.org/@types%2fnode set size:undefined disposed:false
+35 silly fetch manifest zod@*
+36 silly packumentCache full:https://registry.npmjs.org/zod cache-miss
+37 http fetch GET 200 https://registry.npmjs.org/zod 782ms (cache miss)
+38 silly packumentCache full:https://registry.npmjs.org/zod set size:undefined disposed:false
+39 silly fetch manifest axios@*
+40 silly packumentCache full:https://registry.npmjs.org/axios cache-miss
+41 http fetch GET 200 https://registry.npmjs.org/axios 139ms (cache miss)
+42 silly packumentCache full:https://registry.npmjs.org/axios set size:undefined disposed:false
+43 silly placeDep ROOT axios@1.13.5 OK for: new-relic-jules@1.0.0 want: *
+44 silly placeDep ROOT chalk@5.6.2 REPLACE for: new-relic-jules@1.0.0 want: *
+45 silly placeDep ROOT commander@14.0.3 OK for: new-relic-jules@1.0.0 want: *
+46 silly placeDep ROOT dotenv@17.3.1 OK for: new-relic-jules@1.0.0 want: *
+47 silly placeDep ROOT inquirer@13.2.5 OK for: new-relic-jules@1.0.0 want: *
+48 silly placeDep ROOT zod@4.3.6 OK for: new-relic-jules@1.0.0 want: *
+49 silly fetch manifest follow-redirects@^1.15.11
+50 silly packumentCache full:https://registry.npmjs.org/follow-redirects cache-miss
+51 silly fetch manifest form-data@^4.0.5
+52 silly packumentCache full:https://registry.npmjs.org/form-data cache-miss
+53 silly fetch manifest proxy-from-env@^1.1.0
+54 silly packumentCache full:https://registry.npmjs.org/proxy-from-env cache-miss
+55 silly fetch manifest @inquirer/ansi@^2.0.3
+56 silly packumentCache full:https://registry.npmjs.org/@inquirer%2fansi cache-miss
+57 silly fetch manifest @inquirer/core@^11.1.4
+58 silly packumentCache full:https://registry.npmjs.org/@inquirer%2fcore cache-miss
+59 silly fetch manifest @inquirer/prompts@^8.2.1
+60 silly packumentCache full:https://registry.npmjs.org/@inquirer%2fprompts cache-miss
+61 silly fetch manifest @inquirer/type@^4.0.3
+62 silly packumentCache full:https://registry.npmjs.org/@inquirer%2ftype cache-miss
+63 silly fetch manifest mute-stream@^3.0.0
+64 silly packumentCache full:https://registry.npmjs.org/mute-stream cache-miss
+65 silly fetch manifest run-async@^4.0.6
+66 silly packumentCache full:https://registry.npmjs.org/run-async cache-miss
+67 http fetch GET 200 https://registry.npmjs.org/mute-stream 351ms (cache miss)
+68 silly packumentCache full:https://registry.npmjs.org/mute-stream set size:undefined disposed:false
+69 http fetch GET 200 https://registry.npmjs.org/follow-redirects 358ms (cache miss)
+70 silly packumentCache full:https://registry.npmjs.org/follow-redirects set size:undefined disposed:false
+71 http fetch GET 200 https://registry.npmjs.org/proxy-from-env 365ms (cache miss)
+72 silly packumentCache full:https://registry.npmjs.org/proxy-from-env set size:undefined disposed:false
+73 http fetch GET 200 https://registry.npmjs.org/form-data 685ms (cache miss)
+74 silly packumentCache full:https://registry.npmjs.org/form-data set size:undefined disposed:false
+75 http fetch GET 200 https://registry.npmjs.org/@inquirer%2fansi 740ms (cache miss)
+76 silly packumentCache full:https://registry.npmjs.org/@inquirer%2fansi set size:undefined disposed:false
+77 http fetch GET 200 https://registry.npmjs.org/@inquirer%2fprompts 750ms (cache miss)
+78 silly packumentCache full:https://registry.npmjs.org/@inquirer%2fprompts set size:undefined disposed:false
+79 http fetch GET 200 https://registry.npmjs.org/@inquirer%2fcore 762ms (cache miss)
+80 silly packumentCache full:https://registry.npmjs.org/@inquirer%2fcore set size:undefined disposed:false
+81 http fetch GET 200 https://registry.npmjs.org/run-async 943ms (cache miss)
+82 silly packumentCache full:https://registry.npmjs.org/run-async set size:undefined disposed:false
+83 http fetch GET 200 https://registry.npmjs.org/@inquirer%2ftype 1419ms (cache miss)
+84 silly packumentCache full:https://registry.npmjs.org/@inquirer%2ftype set size:undefined disposed:false
+85 silly placeDep ROOT follow-redirects@1.15.11 OK for: axios@1.13.5 want: ^1.15.11
+86 silly placeDep ROOT form-data@4.0.5 OK for: axios@1.13.5 want: ^4.0.5
+87 silly placeDep ROOT proxy-from-env@1.1.0 OK for: axios@1.13.5 want: ^1.1.0
+88 silly fetch manifest asynckit@^0.4.0
+89 silly packumentCache full:https://registry.npmjs.org/asynckit cache-miss
+90 silly fetch manifest combined-stream@^1.0.8
+91 silly packumentCache full:https://registry.npmjs.org/combined-stream cache-miss
+92 silly fetch manifest es-set-tostringtag@^2.1.0
+93 silly packumentCache full:https://registry.npmjs.org/es-set-tostringtag cache-miss
+94 silly fetch manifest hasown@^2.0.2
+95 silly packumentCache full:https://registry.npmjs.org/hasown cache-miss
+96 silly fetch manifest mime-types@^2.1.12
+97 silly packumentCache full:https://registry.npmjs.org/mime-types cache-miss
+98 http fetch GET 200 https://registry.npmjs.org/mime-types 309ms (cache miss)
+99 silly packumentCache full:https://registry.npmjs.org/mime-types set size:undefined disposed:false
+100 http fetch GET 200 https://registry.npmjs.org/hasown 318ms (cache miss)
+101 silly packumentCache full:https://registry.npmjs.org/hasown set size:undefined disposed:false
+102 http fetch GET 200 https://registry.npmjs.org/combined-stream 381ms (cache miss)
+103 silly packumentCache full:https://registry.npmjs.org/combined-stream set size:undefined disposed:false
+104 http fetch GET 200 https://registry.npmjs.org/es-set-tostringtag 425ms (cache miss)
+105 silly packumentCache full:https://registry.npmjs.org/es-set-tostringtag set size:undefined disposed:false
+106 http fetch GET 200 https://registry.npmjs.org/asynckit 522ms (cache miss)
+107 silly packumentCache full:https://registry.npmjs.org/asynckit set size:undefined disposed:false
+108 silly placeDep ROOT asynckit@0.4.0 OK for: form-data@4.0.5 want: ^0.4.0
+109 silly placeDep ROOT combined-stream@1.0.8 OK for: form-data@4.0.5 want: ^1.0.8
+110 silly placeDep ROOT es-set-tostringtag@2.1.0 OK for: form-data@4.0.5 want: ^2.1.0
+111 silly placeDep ROOT hasown@2.0.2 OK for: form-data@4.0.5 want: ^2.0.2
+112 silly placeDep ROOT mime-types@2.1.35 OK for: form-data@4.0.5 want: ^2.1.12
+113 silly fetch manifest delayed-stream@~1.0.0
+114 silly packumentCache full:https://registry.npmjs.org/delayed-stream cache-miss
+115 silly fetch manifest es-errors@^1.3.0
+116 silly packumentCache full:https://registry.npmjs.org/es-errors cache-miss
+117 silly fetch manifest get-intrinsic@^1.2.6
+118 silly packumentCache full:https://registry.npmjs.org/get-intrinsic cache-miss
+119 silly fetch manifest has-tostringtag@^1.0.2
+120 silly packumentCache full:https://registry.npmjs.org/has-tostringtag cache-miss
+121 silly fetch manifest function-bind@^1.1.2
+122 silly packumentCache full:https://registry.npmjs.org/function-bind cache-miss
+123 silly fetch manifest mime-db@1.52.0
+124 silly packumentCache full:https://registry.npmjs.org/mime-db cache-miss
+125 http fetch GET 200 https://registry.npmjs.org/function-bind 152ms (cache miss)
+126 silly packumentCache full:https://registry.npmjs.org/function-bind set size:undefined disposed:false
+127 http fetch GET 200 https://registry.npmjs.org/mime-db 317ms (cache miss)
+128 silly packumentCache full:https://registry.npmjs.org/mime-db set size:undefined disposed:false
+129 http fetch GET 200 https://registry.npmjs.org/has-tostringtag 341ms (cache miss)
+130 silly packumentCache full:https://registry.npmjs.org/has-tostringtag set size:undefined disposed:false
+131 http fetch GET 200 https://registry.npmjs.org/es-errors 344ms (cache miss)
+132 silly packumentCache full:https://registry.npmjs.org/es-errors set size:undefined disposed:false
+133 http fetch GET 200 https://registry.npmjs.org/delayed-stream 674ms (cache miss)
+134 silly packumentCache full:https://registry.npmjs.org/delayed-stream set size:undefined disposed:false
+135 http fetch GET 200 https://registry.npmjs.org/get-intrinsic 818ms (cache miss)
+136 silly packumentCache full:https://registry.npmjs.org/get-intrinsic set size:undefined disposed:false
+137 silly placeDep ROOT delayed-stream@1.0.0 OK for: combined-stream@1.0.8 want: ~1.0.0
+138 silly placeDep ROOT es-errors@1.3.0 OK for: es-set-tostringtag@2.1.0 want: ^1.3.0
+139 silly placeDep ROOT get-intrinsic@1.3.0 OK for: es-set-tostringtag@2.1.0 want: ^1.2.6
+140 silly placeDep ROOT has-tostringtag@1.0.2 OK for: es-set-tostringtag@2.1.0 want: ^1.0.2
+141 silly fetch manifest gopd@^1.2.0
+142 silly packumentCache full:https://registry.npmjs.org/gopd cache-miss
+143 silly fetch manifest get-proto@^1.0.1
+144 silly packumentCache full:https://registry.npmjs.org/get-proto cache-miss
+145 silly fetch manifest has-symbols@^1.1.0
+146 silly packumentCache full:https://registry.npmjs.org/has-symbols cache-miss
+147 silly fetch manifest es-object-atoms@^1.1.1
+148 silly packumentCache full:https://registry.npmjs.org/es-object-atoms cache-miss
+149 silly fetch manifest math-intrinsics@^1.1.0
+150 silly packumentCache full:https://registry.npmjs.org/math-intrinsics cache-miss
+151 silly fetch manifest es-define-property@^1.0.1
+152 silly packumentCache full:https://registry.npmjs.org/es-define-property cache-miss
+153 silly fetch manifest call-bind-apply-helpers@^1.0.2
+154 silly packumentCache full:https://registry.npmjs.org/call-bind-apply-helpers cache-miss
+155 silly fetch manifest has-symbols@^1.0.3
+156 silly packumentCache full:https://registry.npmjs.org/has-symbols cache-miss
+157 http fetch GET 200 https://registry.npmjs.org/gopd 65ms (cache miss)
+158 silly packumentCache full:https://registry.npmjs.org/gopd set size:undefined disposed:false
+159 http fetch GET 200 https://registry.npmjs.org/has-symbols 75ms (cache miss)
+160 silly packumentCache full:https://registry.npmjs.org/has-symbols set size:undefined disposed:false
+161 http fetch GET 200 https://registry.npmjs.org/has-symbols 114ms (cache miss)
+162 silly packumentCache full:https://registry.npmjs.org/has-symbols set size:undefined disposed:false
+163 http fetch GET 200 https://registry.npmjs.org/get-proto 116ms (cache miss)
+164 silly packumentCache full:https://registry.npmjs.org/get-proto set size:undefined disposed:false
+165 http fetch GET 200 https://registry.npmjs.org/es-object-atoms 189ms (cache miss)
+166 silly packumentCache full:https://registry.npmjs.org/es-object-atoms set size:undefined disposed:false
+167 http fetch GET 200 https://registry.npmjs.org/es-define-property 197ms (cache miss)
+168 silly packumentCache full:https://registry.npmjs.org/es-define-property set size:undefined disposed:false
+169 http fetch GET 200 https://registry.npmjs.org/math-intrinsics 320ms (cache miss)
+170 silly packumentCache full:https://registry.npmjs.org/math-intrinsics set size:undefined disposed:false
+171 http fetch GET 200 https://registry.npmjs.org/call-bind-apply-helpers 385ms (cache miss)
+172 silly packumentCache full:https://registry.npmjs.org/call-bind-apply-helpers set size:undefined disposed:false
+173 silly placeDep ROOT call-bind-apply-helpers@1.0.2 OK for: get-intrinsic@1.3.0 want: ^1.0.2
+174 silly placeDep ROOT es-define-property@1.0.1 OK for: get-intrinsic@1.3.0 want: ^1.0.1
+175 silly placeDep ROOT es-object-atoms@1.1.1 OK for: get-intrinsic@1.3.0 want: ^1.1.1
+176 silly placeDep ROOT function-bind@1.1.2 OK for: get-intrinsic@1.3.0 want: ^1.1.2
+177 silly placeDep ROOT get-proto@1.0.1 OK for: get-intrinsic@1.3.0 want: ^1.0.1
+178 silly placeDep ROOT gopd@1.2.0 OK for: get-intrinsic@1.3.0 want: ^1.2.0
+179 silly placeDep ROOT has-symbols@1.1.0 OK for: get-intrinsic@1.3.0 want: ^1.1.0
+180 silly placeDep ROOT math-intrinsics@1.1.0 OK for: get-intrinsic@1.3.0 want: ^1.1.0
+181 silly fetch manifest dunder-proto@^1.0.1
+182 silly packumentCache full:https://registry.npmjs.org/dunder-proto cache-miss
+183 http fetch GET 200 https://registry.npmjs.org/dunder-proto 161ms (cache miss)
+184 silly packumentCache full:https://registry.npmjs.org/dunder-proto set size:undefined disposed:false
+185 silly placeDep ROOT dunder-proto@1.0.1 OK for: get-proto@1.0.1 want: ^1.0.1
+186 silly fetch manifest @types/node@>=18
+187 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+188 http cache https://registry.npmjs.org/@types%2fnode 20ms (cache hit)
+189 silly packumentCache full:https://registry.npmjs.org/@types%2fnode set size:10858893 disposed:false
+190 silly placeDep ROOT @inquirer/ansi@2.0.3 OK for: inquirer@13.2.5 want: ^2.0.3
+191 silly placeDep ROOT @inquirer/core@11.1.4 OK for: inquirer@13.2.5 want: ^11.1.4
+192 silly placeDep ROOT @inquirer/prompts@8.2.1 OK for: inquirer@13.2.5 want: ^8.2.1
+193 silly placeDep ROOT @inquirer/type@4.0.3 OK for: inquirer@13.2.5 want: ^4.0.3
+194 silly placeDep ROOT mute-stream@3.0.0 OK for: inquirer@13.2.5 want: ^3.0.0
+195 silly placeDep ROOT run-async@4.0.6 OK for: inquirer@13.2.5 want: ^4.0.6
+196 silly fetch manifest @inquirer/figures@^2.0.3
+197 silly packumentCache full:https://registry.npmjs.org/@inquirer%2ffigures cache-miss
+198 silly fetch manifest cli-width@^4.1.0
+199 silly packumentCache full:https://registry.npmjs.org/cli-width cache-miss
+200 silly fetch manifest fast-wrap-ansi@^0.2.0
+201 silly packumentCache full:https://registry.npmjs.org/fast-wrap-ansi cache-miss
+202 silly fetch manifest signal-exit@^4.1.0
+203 silly packumentCache full:https://registry.npmjs.org/signal-exit cache-miss
+204 silly fetch manifest @inquirer/checkbox@^5.0.5
+205 silly packumentCache full:https://registry.npmjs.org/@inquirer%2fcheckbox cache-miss
+206 silly fetch manifest @inquirer/confirm@^6.0.5
+207 silly packumentCache full:https://registry.npmjs.org/@inquirer%2fconfirm cache-miss
+208 silly fetch manifest @inquirer/editor@^5.0.5
+209 silly packumentCache full:https://registry.npmjs.org/@inquirer%2feditor cache-miss
+210 silly fetch manifest @inquirer/expand@^5.0.5
+211 silly packumentCache full:https://registry.npmjs.org/@inquirer%2fexpand cache-miss
+212 silly fetch manifest @inquirer/input@^5.0.5
+213 silly packumentCache full:https://registry.npmjs.org/@inquirer%2finput cache-miss
+214 silly fetch manifest @inquirer/number@^4.0.5
+215 silly packumentCache full:https://registry.npmjs.org/@inquirer%2fnumber cache-miss
+216 http fetch GET 200 https://registry.npmjs.org/fast-wrap-ansi 466ms (cache miss)
+217 silly packumentCache full:https://registry.npmjs.org/fast-wrap-ansi set size:undefined disposed:false
+218 silly fetch manifest @inquirer/password@^5.0.5
+219 silly packumentCache full:https://registry.npmjs.org/@inquirer%2fpassword cache-miss
+220 http fetch GET 200 https://registry.npmjs.org/cli-width 662ms (cache miss)
+221 silly packumentCache full:https://registry.npmjs.org/cli-width set size:undefined disposed:false
+222 silly fetch manifest @inquirer/rawlist@^5.2.1
+223 silly packumentCache full:https://registry.npmjs.org/@inquirer%2frawlist cache-miss
+224 http fetch GET 200 https://registry.npmjs.org/@inquirer%2fcheckbox 665ms (cache miss)
+225 silly packumentCache full:https://registry.npmjs.org/@inquirer%2fcheckbox set size:undefined disposed:false
+226 silly fetch manifest @inquirer/search@^4.1.1
+227 silly packumentCache full:https://registry.npmjs.org/@inquirer%2fsearch cache-miss
+228 http fetch GET 200 https://registry.npmjs.org/@inquirer%2fconfirm 668ms (cache miss)
+229 silly packumentCache full:https://registry.npmjs.org/@inquirer%2fconfirm set size:undefined disposed:false
+230 silly fetch manifest @inquirer/select@^5.0.5
+231 silly packumentCache full:https://registry.npmjs.org/@inquirer%2fselect cache-miss
+232 http fetch GET 200 https://registry.npmjs.org/@inquirer%2feditor 685ms (cache miss)
+233 silly packumentCache full:https://registry.npmjs.org/@inquirer%2feditor set size:undefined disposed:false
+234 http fetch GET 200 https://registry.npmjs.org/signal-exit 689ms (cache miss)
+235 silly packumentCache full:https://registry.npmjs.org/signal-exit set size:undefined disposed:false
+236 http fetch GET 200 https://registry.npmjs.org/@inquirer%2finput 774ms (cache miss)
+237 silly packumentCache full:https://registry.npmjs.org/@inquirer%2finput set size:undefined disposed:false
+238 http fetch GET 200 https://registry.npmjs.org/@inquirer%2ffigures 880ms (cache miss)
+239 silly packumentCache full:https://registry.npmjs.org/@inquirer%2ffigures set size:undefined disposed:false
+240 http fetch GET 200 https://registry.npmjs.org/@inquirer%2fnumber 964ms (cache miss)
+241 silly packumentCache full:https://registry.npmjs.org/@inquirer%2fnumber set size:undefined disposed:false
+242 http fetch GET 200 https://registry.npmjs.org/@inquirer%2fexpand 1017ms (cache miss)
+243 silly packumentCache full:https://registry.npmjs.org/@inquirer%2fexpand set size:undefined disposed:false
+244 http fetch GET 200 https://registry.npmjs.org/@inquirer%2fpassword 992ms (cache miss)
+245 silly packumentCache full:https://registry.npmjs.org/@inquirer%2fpassword set size:undefined disposed:false
+246 http fetch GET 200 https://registry.npmjs.org/@inquirer%2fselect 985ms (cache miss)
+247 silly packumentCache full:https://registry.npmjs.org/@inquirer%2fselect set size:undefined disposed:false
+248 http fetch GET 200 https://registry.npmjs.org/@inquirer%2fsearch 1027ms (cache miss)
+249 silly packumentCache full:https://registry.npmjs.org/@inquirer%2fsearch set size:undefined disposed:false
+250 http fetch GET 200 https://registry.npmjs.org/@inquirer%2frawlist 1041ms (cache miss)
+251 silly packumentCache full:https://registry.npmjs.org/@inquirer%2frawlist set size:undefined disposed:false
+252 silly placeDep ROOT @inquirer/figures@2.0.3 OK for: @inquirer/core@11.1.4 want: ^2.0.3
+253 silly placeDep ROOT cli-width@4.1.0 OK for: @inquirer/core@11.1.4 want: ^4.1.0
+254 silly placeDep ROOT fast-wrap-ansi@0.2.0 OK for: @inquirer/core@11.1.4 want: ^0.2.0
+255 silly placeDep ROOT signal-exit@4.1.0 OK for: @inquirer/core@11.1.4 want: ^4.1.0
+256 silly fetch manifest fast-string-width@^3.0.2
+257 silly packumentCache full:https://registry.npmjs.org/fast-string-width cache-miss
+258 http fetch GET 200 https://registry.npmjs.org/fast-string-width 350ms (cache miss)
+259 silly packumentCache full:https://registry.npmjs.org/fast-string-width set size:undefined disposed:false
+260 silly placeDep ROOT @inquirer/checkbox@5.0.7 OK for: @inquirer/prompts@8.2.1 want: ^5.0.5
+261 silly placeDep ROOT @inquirer/confirm@6.0.7 OK for: @inquirer/prompts@8.2.1 want: ^6.0.5
+262 silly placeDep ROOT @inquirer/editor@5.0.7 OK for: @inquirer/prompts@8.2.1 want: ^5.0.5
+263 silly placeDep ROOT @inquirer/expand@5.0.7 OK for: @inquirer/prompts@8.2.1 want: ^5.0.5
+264 silly placeDep ROOT @inquirer/input@5.0.7 OK for: @inquirer/prompts@8.2.1 want: ^5.0.5
+265 silly placeDep ROOT @inquirer/number@4.0.7 OK for: @inquirer/prompts@8.2.1 want: ^4.0.5
+266 silly placeDep ROOT @inquirer/password@5.0.7 OK for: @inquirer/prompts@8.2.1 want: ^5.0.5
+267 silly placeDep ROOT @inquirer/rawlist@5.2.3 OK for: @inquirer/prompts@8.2.1 want: ^5.2.1
+268 silly placeDep ROOT @inquirer/search@4.1.3 OK for: @inquirer/prompts@8.2.1 want: ^4.1.1
+269 silly placeDep ROOT @inquirer/select@5.0.7 OK for: @inquirer/prompts@8.2.1 want: ^5.0.5
+270 silly fetch manifest @inquirer/external-editor@^2.0.3
+271 silly packumentCache full:https://registry.npmjs.org/@inquirer%2fexternal-editor cache-miss
+272 http fetch GET 200 https://registry.npmjs.org/@inquirer%2fexternal-editor 646ms (cache miss)
+273 silly packumentCache full:https://registry.npmjs.org/@inquirer%2fexternal-editor set size:undefined disposed:false
+274 silly placeDep ROOT @inquirer/external-editor@2.0.3 OK for: @inquirer/editor@5.0.7 want: ^2.0.3
+275 silly fetch manifest chardet@^2.1.1
+276 silly packumentCache full:https://registry.npmjs.org/chardet cache-miss
+277 silly fetch manifest iconv-lite@^0.7.2
+278 silly packumentCache full:https://registry.npmjs.org/iconv-lite cache-miss
+279 http fetch GET 200 https://registry.npmjs.org/iconv-lite 308ms (cache miss)
+280 silly packumentCache full:https://registry.npmjs.org/iconv-lite set size:undefined disposed:false
+281 http fetch GET 200 https://registry.npmjs.org/chardet 1028ms (cache miss)
+282 silly packumentCache full:https://registry.npmjs.org/chardet set size:undefined disposed:false
+283 silly placeDep ROOT chardet@2.1.1 OK for: @inquirer/external-editor@2.0.3 want: ^2.1.1
+284 silly placeDep ROOT iconv-lite@0.7.2 OK for: @inquirer/external-editor@2.0.3 want: ^0.7.2
+285 silly fetch manifest safer-buffer@>= 2.1.2 < 3.0.0
+286 silly packumentCache full:https://registry.npmjs.org/safer-buffer cache-miss
+287 http fetch GET 200 https://registry.npmjs.org/safer-buffer 506ms (cache miss)
+288 silly packumentCache full:https://registry.npmjs.org/safer-buffer set size:undefined disposed:false
+289 silly placeDep ROOT fast-string-width@3.0.2 OK for: fast-wrap-ansi@0.2.0 want: ^3.0.2
+290 silly fetch manifest fast-string-truncated-width@^3.0.2
+291 silly packumentCache full:https://registry.npmjs.org/fast-string-truncated-width cache-miss
+292 http fetch GET 200 https://registry.npmjs.org/fast-string-truncated-width 535ms (cache miss)
+293 silly packumentCache full:https://registry.npmjs.org/fast-string-truncated-width set size:undefined disposed:false
+294 silly placeDep ROOT fast-string-truncated-width@3.0.3 OK for: fast-string-width@3.0.2 want: ^3.0.2
+295 silly placeDep ROOT safer-buffer@2.1.2 OK for: iconv-lite@0.7.2 want: >= 2.1.2 < 3.0.0
+296 silly placeDep ROOT mime-db@1.52.0 OK for: mime-types@2.1.35 want: 1.52.0
+297 silly reify moves {}
+298 silly audit bulk request {
+298 silly audit   acorn: [ '8.15.0' ],
+298 silly audit   'acorn-walk': [ '8.3.4' ],
+298 silly audit   arg: [ '4.1.3' ],
+298 silly audit   diff: [ '4.0.4' ],
+298 silly audit   'create-require': [ '1.1.1' ],
+298 silly audit   'make-error': [ '1.3.6' ],
+298 silly audit   rxjs: [ '7.8.2' ],
+298 silly audit   'ts-node': [ '10.9.2' ],
+298 silly audit   tslib: [ '2.8.1' ],
+298 silly audit   typescript: [ '5.9.3' ],
+298 silly audit   'undici-types': [ '7.16.0' ],
+298 silly audit   'v8-compile-cache-lib': [ '3.0.1' ],
+298 silly audit   yn: [ '3.1.1' ],
+298 silly audit   '@cspotcode/source-map-support': [ '0.8.1' ],
+298 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+298 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+298 silly audit   '@jridgewell/trace-mapping': [ '0.3.9' ],
+298 silly audit   '@tsconfig/node10': [ '1.0.12' ],
+298 silly audit   '@tsconfig/node12': [ '1.0.11' ],
+298 silly audit   '@tsconfig/node16': [ '1.0.4' ],
+298 silly audit   '@tsconfig/node14': [ '1.0.3' ],
+298 silly audit   '@types/chalk': [ '2.2.4' ],
+298 silly audit   '@types/inquirer': [ '9.0.9' ],
+298 silly audit   '@types/node': [ '25.2.3' ],
+298 silly audit   '@types/through': [ '0.0.33' ],
+298 silly audit   axios: [ '1.13.5' ],
+298 silly audit   chalk: [ '5.6.2' ],
+298 silly audit   commander: [ '14.0.3' ],
+298 silly audit   dotenv: [ '17.3.1' ],
+298 silly audit   inquirer: [ '13.2.5' ],
+298 silly audit   zod: [ '4.3.6' ],
+298 silly audit   'follow-redirects': [ '1.15.11' ],
+298 silly audit   'form-data': [ '4.0.5' ],
+298 silly audit   'proxy-from-env': [ '1.1.0' ],
+298 silly audit   asynckit: [ '0.4.0' ],
+298 silly audit   'combined-stream': [ '1.0.8' ],
+298 silly audit   'es-set-tostringtag': [ '2.1.0' ],
+298 silly audit   hasown: [ '2.0.2' ],
+298 silly audit   'mime-types': [ '2.1.35' ],
+298 silly audit   'delayed-stream': [ '1.0.0' ],
+298 silly audit   'es-errors': [ '1.3.0' ],
+298 silly audit   'get-intrinsic': [ '1.3.0' ],
+298 silly audit   'has-tostringtag': [ '1.0.2' ],
+298 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+298 silly audit   'es-define-property': [ '1.0.1' ],
+298 silly audit   'es-object-atoms': [ '1.1.1' ],
+298 silly audit   'function-bind': [ '1.1.2' ],
+298 silly audit   'get-proto': [ '1.0.1' ],
+298 silly audit   gopd: [ '1.2.0' ],
+298 silly audit   'has-symbols': [ '1.1.0' ],
+298 silly audit   'math-intrinsics': [ '1.1.0' ],
+298 silly audit   'dunder-proto': [ '1.0.1' ],
+298 silly audit   '@inquirer/ansi': [ '2.0.3' ],
+298 silly audit   '@inquirer/core': [ '11.1.4' ],
+298 silly audit   '@inquirer/prompts': [ '8.2.1' ],
+298 silly audit   '@inquirer/type': [ '4.0.3' ],
+298 silly audit   'mute-stream': [ '3.0.0' ],
+298 silly audit   'run-async': [ '4.0.6' ],
+298 silly audit   '@inquirer/figures': [ '2.0.3' ],
+298 silly audit   'cli-width': [ '4.1.0' ],
+298 silly audit   'fast-wrap-ansi': [ '0.2.0' ],
+298 silly audit   'signal-exit': [ '4.1.0' ],
+298 silly audit   '@inquirer/checkbox': [ '5.0.7' ],
+298 silly audit   '@inquirer/confirm': [ '6.0.7' ],
+298 silly audit   '@inquirer/editor': [ '5.0.7' ],
+298 silly audit   '@inquirer/expand': [ '5.0.7' ],
+298 silly audit   '@inquirer/input': [ '5.0.7' ],
+298 silly audit   '@inquirer/number': [ '4.0.7' ],
+298 silly audit   '@inquirer/password': [ '5.0.7' ],
+298 silly audit   '@inquirer/rawlist': [ '5.2.3' ],
+298 silly audit   '@inquirer/search': [ '4.1.3' ],
+298 silly audit   '@inquirer/select': [ '5.0.7' ],
+298 silly audit   '@inquirer/external-editor': [ '2.0.3' ],
+298 silly audit   chardet: [ '2.1.1' ],
+298 silly audit   'iconv-lite': [ '0.7.2' ],
+298 silly audit   'fast-string-width': [ '3.0.2' ],
+298 silly audit   'fast-string-truncated-width': [ '3.0.3' ],
+298 silly audit   'safer-buffer': [ '2.1.2' ],
+298 silly audit   'mime-db': [ '1.52.0' ]
+298 silly audit }
+299 http cache safer-buffer@https://registry.npmjs.org/safer-buffer/-/safer-buffer-2.1.2.tgz 0ms (cache hit)
+300 http cache mime-db@https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz 0ms (cache hit)
+301 http cache fast-string-truncated-width@https://registry.npmjs.org/fast-string-truncated-width/-/fast-string-truncated-width-3.0.3.tgz 0ms (cache hit)
+302 http cache iconv-lite@https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.7.2.tgz 0ms (cache hit)
+303 http cache fast-string-width@https://registry.npmjs.org/fast-string-width/-/fast-string-width-3.0.2.tgz 0ms (cache hit)
+304 http cache chardet@https://registry.npmjs.org/chardet/-/chardet-2.1.1.tgz 0ms (cache hit)
+305 http cache @inquirer/external-editor@https://registry.npmjs.org/@inquirer/external-editor/-/external-editor-2.0.3.tgz 0ms (cache hit)
+306 http cache @inquirer/rawlist@https://registry.npmjs.org/@inquirer/rawlist/-/rawlist-5.2.3.tgz 0ms (cache hit)
+307 http cache @inquirer/search@https://registry.npmjs.org/@inquirer/search/-/search-4.1.3.tgz 0ms (cache hit)
+308 http cache @inquirer/select@https://registry.npmjs.org/@inquirer/select/-/select-5.0.7.tgz 0ms (cache hit)
+309 http cache @inquirer/password@https://registry.npmjs.org/@inquirer/password/-/password-5.0.7.tgz 0ms (cache hit)
+310 http cache @inquirer/number@https://registry.npmjs.org/@inquirer/number/-/number-4.0.7.tgz 0ms (cache hit)
+311 http cache @inquirer/expand@https://registry.npmjs.org/@inquirer/expand/-/expand-5.0.7.tgz 0ms (cache hit)
+312 http cache @inquirer/editor@https://registry.npmjs.org/@inquirer/editor/-/editor-5.0.7.tgz 0ms (cache hit)
+313 http cache @inquirer/input@https://registry.npmjs.org/@inquirer/input/-/input-5.0.7.tgz 0ms (cache hit)
+314 http cache @inquirer/confirm@https://registry.npmjs.org/@inquirer/confirm/-/confirm-6.0.7.tgz 0ms (cache hit)
+315 http cache @inquirer/checkbox@https://registry.npmjs.org/@inquirer/checkbox/-/checkbox-5.0.7.tgz 0ms (cache hit)
+316 http cache cli-width@https://registry.npmjs.org/cli-width/-/cli-width-4.1.0.tgz 0ms (cache hit)
+317 http cache fast-wrap-ansi@https://registry.npmjs.org/fast-wrap-ansi/-/fast-wrap-ansi-0.2.0.tgz 0ms (cache hit)
+318 http cache run-async@https://registry.npmjs.org/run-async/-/run-async-4.0.6.tgz 0ms (cache hit)
+319 http cache @inquirer/figures@https://registry.npmjs.org/@inquirer/figures/-/figures-2.0.3.tgz 0ms (cache hit)
+320 http cache mute-stream@https://registry.npmjs.org/mute-stream/-/mute-stream-3.0.0.tgz 0ms (cache hit)
+321 http cache signal-exit@https://registry.npmjs.org/signal-exit/-/signal-exit-4.1.0.tgz 0ms (cache hit)
+322 http cache @inquirer/prompts@https://registry.npmjs.org/@inquirer/prompts/-/prompts-8.2.1.tgz 0ms (cache hit)
+323 http cache @inquirer/core@https://registry.npmjs.org/@inquirer/core/-/core-11.1.4.tgz 0ms (cache hit)
+324 http cache @inquirer/ansi@https://registry.npmjs.org/@inquirer/ansi/-/ansi-2.0.3.tgz 0ms (cache hit)
+325 http cache dunder-proto@https://registry.npmjs.org/dunder-proto/-/dunder-proto-1.0.1.tgz 0ms (cache hit)
+326 http cache @inquirer/type@https://registry.npmjs.org/@inquirer/type/-/type-4.0.3.tgz 0ms (cache hit)
+327 http cache math-intrinsics@https://registry.npmjs.org/math-intrinsics/-/math-intrinsics-1.1.0.tgz 0ms (cache hit)
+328 http cache has-symbols@https://registry.npmjs.org/has-symbols/-/has-symbols-1.1.0.tgz 0ms (cache hit)
+329 http cache gopd@https://registry.npmjs.org/gopd/-/gopd-1.2.0.tgz 0ms (cache hit)
+330 http cache get-proto@https://registry.npmjs.org/get-proto/-/get-proto-1.0.1.tgz 0ms (cache hit)
+331 http cache function-bind@https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz 0ms (cache hit)
+332 http cache es-object-atoms@https://registry.npmjs.org/es-object-atoms/-/es-object-atoms-1.1.1.tgz 0ms (cache hit)
+333 http cache es-define-property@https://registry.npmjs.org/es-define-property/-/es-define-property-1.0.1.tgz 0ms (cache hit)
+334 http cache call-bind-apply-helpers@https://registry.npmjs.org/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz 0ms (cache hit)
+335 http cache has-tostringtag@https://registry.npmjs.org/has-tostringtag/-/has-tostringtag-1.0.2.tgz 0ms (cache hit)
+336 http cache es-errors@https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz 0ms (cache hit)
+337 http cache delayed-stream@https://registry.npmjs.org/delayed-stream/-/delayed-stream-1.0.0.tgz 0ms (cache hit)
+338 http cache mime-types@https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz 0ms (cache hit)
+339 http cache hasown@https://registry.npmjs.org/hasown/-/hasown-2.0.2.tgz 0ms (cache hit)
+340 http cache es-set-tostringtag@https://registry.npmjs.org/es-set-tostringtag/-/es-set-tostringtag-2.1.0.tgz 0ms (cache hit)
+341 http cache combined-stream@https://registry.npmjs.org/combined-stream/-/combined-stream-1.0.8.tgz 0ms (cache hit)
+342 http cache asynckit@https://registry.npmjs.org/asynckit/-/asynckit-0.4.0.tgz 0ms (cache hit)
+343 http cache get-intrinsic@https://registry.npmjs.org/get-intrinsic/-/get-intrinsic-1.3.0.tgz 0ms (cache hit)
+344 http cache proxy-from-env@https://registry.npmjs.org/proxy-from-env/-/proxy-from-env-1.1.0.tgz 0ms (cache hit)
+345 http cache form-data@https://registry.npmjs.org/form-data/-/form-data-4.0.5.tgz 0ms (cache hit)
+346 http cache follow-redirects@https://registry.npmjs.org/follow-redirects/-/follow-redirects-1.15.11.tgz 0ms (cache hit)
+347 http cache zod@https://registry.npmjs.org/zod/-/zod-4.3.6.tgz 0ms (cache hit)
+348 http cache inquirer@https://registry.npmjs.org/inquirer/-/inquirer-13.2.5.tgz 0ms (cache hit)
+349 http cache dotenv@https://registry.npmjs.org/dotenv/-/dotenv-17.3.1.tgz 0ms (cache hit)
+350 http cache commander@https://registry.npmjs.org/commander/-/commander-14.0.3.tgz 0ms (cache hit)
+351 http cache axios@https://registry.npmjs.org/axios/-/axios-1.13.5.tgz 0ms (cache hit)
+352 silly tarball no local data for safer-buffer@https://registry.npmjs.org/safer-buffer/-/safer-buffer-2.1.2.tgz. Extracting by manifest.
+353 silly tarball no local data for mime-db@https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz. Extracting by manifest.
+354 silly tarball no local data for fast-string-truncated-width@https://registry.npmjs.org/fast-string-truncated-width/-/fast-string-truncated-width-3.0.3.tgz. Extracting by manifest.
+355 silly tarball no local data for iconv-lite@https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.7.2.tgz. Extracting by manifest.
+356 silly tarball no local data for fast-string-width@https://registry.npmjs.org/fast-string-width/-/fast-string-width-3.0.2.tgz. Extracting by manifest.
+357 silly tarball no local data for chardet@https://registry.npmjs.org/chardet/-/chardet-2.1.1.tgz. Extracting by manifest.
+358 silly tarball no local data for @inquirer/external-editor@https://registry.npmjs.org/@inquirer/external-editor/-/external-editor-2.0.3.tgz. Extracting by manifest.
+359 silly tarball no local data for @inquirer/rawlist@https://registry.npmjs.org/@inquirer/rawlist/-/rawlist-5.2.3.tgz. Extracting by manifest.
+360 silly tarball no local data for @inquirer/search@https://registry.npmjs.org/@inquirer/search/-/search-4.1.3.tgz. Extracting by manifest.
+361 silly tarball no local data for @inquirer/select@https://registry.npmjs.org/@inquirer/select/-/select-5.0.7.tgz. Extracting by manifest.
+362 silly tarball no local data for @inquirer/password@https://registry.npmjs.org/@inquirer/password/-/password-5.0.7.tgz. Extracting by manifest.
+363 silly tarball no local data for @inquirer/number@https://registry.npmjs.org/@inquirer/number/-/number-4.0.7.tgz. Extracting by manifest.
+364 silly tarball no local data for @inquirer/expand@https://registry.npmjs.org/@inquirer/expand/-/expand-5.0.7.tgz. Extracting by manifest.
+365 silly tarball no local data for @inquirer/editor@https://registry.npmjs.org/@inquirer/editor/-/editor-5.0.7.tgz. Extracting by manifest.
+366 silly tarball no local data for @inquirer/input@https://registry.npmjs.org/@inquirer/input/-/input-5.0.7.tgz. Extracting by manifest.
+367 silly tarball no local data for @inquirer/confirm@https://registry.npmjs.org/@inquirer/confirm/-/confirm-6.0.7.tgz. Extracting by manifest.
+368 silly tarball no local data for @inquirer/checkbox@https://registry.npmjs.org/@inquirer/checkbox/-/checkbox-5.0.7.tgz. Extracting by manifest.
+369 silly tarball no local data for cli-width@https://registry.npmjs.org/cli-width/-/cli-width-4.1.0.tgz. Extracting by manifest.
+370 silly tarball no local data for fast-wrap-ansi@https://registry.npmjs.org/fast-wrap-ansi/-/fast-wrap-ansi-0.2.0.tgz. Extracting by manifest.
+371 silly tarball no local data for run-async@https://registry.npmjs.org/run-async/-/run-async-4.0.6.tgz. Extracting by manifest.
+372 silly tarball no local data for @inquirer/figures@https://registry.npmjs.org/@inquirer/figures/-/figures-2.0.3.tgz. Extracting by manifest.
+373 silly tarball no local data for mute-stream@https://registry.npmjs.org/mute-stream/-/mute-stream-3.0.0.tgz. Extracting by manifest.
+374 silly tarball no local data for signal-exit@https://registry.npmjs.org/signal-exit/-/signal-exit-4.1.0.tgz. Extracting by manifest.
+375 silly tarball no local data for @inquirer/prompts@https://registry.npmjs.org/@inquirer/prompts/-/prompts-8.2.1.tgz. Extracting by manifest.
+376 silly tarball no local data for @inquirer/core@https://registry.npmjs.org/@inquirer/core/-/core-11.1.4.tgz. Extracting by manifest.
+377 silly tarball no local data for @inquirer/ansi@https://registry.npmjs.org/@inquirer/ansi/-/ansi-2.0.3.tgz. Extracting by manifest.
+378 silly tarball no local data for dunder-proto@https://registry.npmjs.org/dunder-proto/-/dunder-proto-1.0.1.tgz. Extracting by manifest.
+379 silly tarball no local data for @inquirer/type@https://registry.npmjs.org/@inquirer/type/-/type-4.0.3.tgz. Extracting by manifest.
+380 silly tarball no local data for math-intrinsics@https://registry.npmjs.org/math-intrinsics/-/math-intrinsics-1.1.0.tgz. Extracting by manifest.
+381 silly tarball no local data for has-symbols@https://registry.npmjs.org/has-symbols/-/has-symbols-1.1.0.tgz. Extracting by manifest.
+382 silly tarball no local data for gopd@https://registry.npmjs.org/gopd/-/gopd-1.2.0.tgz. Extracting by manifest.
+383 silly tarball no local data for get-proto@https://registry.npmjs.org/get-proto/-/get-proto-1.0.1.tgz. Extracting by manifest.
+384 silly tarball no local data for function-bind@https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz. Extracting by manifest.
+385 silly tarball no local data for es-object-atoms@https://registry.npmjs.org/es-object-atoms/-/es-object-atoms-1.1.1.tgz. Extracting by manifest.
+386 silly tarball no local data for es-define-property@https://registry.npmjs.org/es-define-property/-/es-define-property-1.0.1.tgz. Extracting by manifest.
+387 silly tarball no local data for call-bind-apply-helpers@https://registry.npmjs.org/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz. Extracting by manifest.
+388 silly tarball no local data for has-tostringtag@https://registry.npmjs.org/has-tostringtag/-/has-tostringtag-1.0.2.tgz. Extracting by manifest.
+389 silly tarball no local data for es-errors@https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz. Extracting by manifest.
+390 silly tarball no local data for delayed-stream@https://registry.npmjs.org/delayed-stream/-/delayed-stream-1.0.0.tgz. Extracting by manifest.
+391 silly tarball no local data for mime-types@https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz. Extracting by manifest.
+392 silly tarball no local data for hasown@https://registry.npmjs.org/hasown/-/hasown-2.0.2.tgz. Extracting by manifest.
+393 silly tarball no local data for es-set-tostringtag@https://registry.npmjs.org/es-set-tostringtag/-/es-set-tostringtag-2.1.0.tgz. Extracting by manifest.
+394 silly tarball no local data for combined-stream@https://registry.npmjs.org/combined-stream/-/combined-stream-1.0.8.tgz. Extracting by manifest.
+395 silly tarball no local data for asynckit@https://registry.npmjs.org/asynckit/-/asynckit-0.4.0.tgz. Extracting by manifest.
+396 silly tarball no local data for get-intrinsic@https://registry.npmjs.org/get-intrinsic/-/get-intrinsic-1.3.0.tgz. Extracting by manifest.
+397 silly tarball no local data for proxy-from-env@https://registry.npmjs.org/proxy-from-env/-/proxy-from-env-1.1.0.tgz. Extracting by manifest.
+398 silly tarball no local data for form-data@https://registry.npmjs.org/form-data/-/form-data-4.0.5.tgz. Extracting by manifest.
+399 silly tarball no local data for follow-redirects@https://registry.npmjs.org/follow-redirects/-/follow-redirects-1.15.11.tgz. Extracting by manifest.
+400 silly tarball no local data for zod@https://registry.npmjs.org/zod/-/zod-4.3.6.tgz. Extracting by manifest.
+401 silly tarball no local data for inquirer@https://registry.npmjs.org/inquirer/-/inquirer-13.2.5.tgz. Extracting by manifest.
+402 silly tarball no local data for dotenv@https://registry.npmjs.org/dotenv/-/dotenv-17.3.1.tgz. Extracting by manifest.
+403 silly tarball no local data for commander@https://registry.npmjs.org/commander/-/commander-14.0.3.tgz. Extracting by manifest.
+404 silly tarball no local data for axios@https://registry.npmjs.org/axios/-/axios-1.13.5.tgz. Extracting by manifest.
+405 http fetch GET 200 https://registry.npmjs.org/safer-buffer/-/safer-buffer-2.1.2.tgz 121ms (cache miss)
+406 http fetch GET 200 https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.7.2.tgz 129ms (cache miss)
+407 http fetch GET 200 https://registry.npmjs.org/chardet/-/chardet-2.1.1.tgz 140ms (cache miss)
+408 http fetch GET 200 https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz 328ms (cache miss)
+409 http fetch GET 200 https://registry.npmjs.org/cli-width/-/cli-width-4.1.0.tgz 401ms (cache miss)
+410 http fetch GET 200 https://registry.npmjs.org/fast-string-truncated-width/-/fast-string-truncated-width-3.0.3.tgz 500ms (cache miss)
+411 http fetch GET 200 https://registry.npmjs.org/@inquirer/rawlist/-/rawlist-5.2.3.tgz 519ms (cache miss)
+412 http fetch GET 200 https://registry.npmjs.org/fast-string-width/-/fast-string-width-3.0.2.tgz 540ms (cache miss)
+413 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 554ms
+414 silly audit report {}
+415 http fetch GET 200 https://registry.npmjs.org/@inquirer/confirm/-/confirm-6.0.7.tgz 596ms (cache miss)
+416 http fetch GET 200 https://registry.npmjs.org/@inquirer/password/-/password-5.0.7.tgz 596ms (cache miss)
+417 http fetch GET 200 https://registry.npmjs.org/@inquirer/checkbox/-/checkbox-5.0.7.tgz 621ms (cache miss)
+418 http fetch GET 200 https://registry.npmjs.org/@inquirer/expand/-/expand-5.0.7.tgz 624ms (cache miss)
+419 http fetch GET 200 https://registry.npmjs.org/signal-exit/-/signal-exit-4.1.0.tgz 624ms (cache miss)
+420 http fetch GET 200 https://registry.npmjs.org/fast-wrap-ansi/-/fast-wrap-ansi-0.2.0.tgz 640ms (cache miss)
+421 http fetch GET 200 https://registry.npmjs.org/dunder-proto/-/dunder-proto-1.0.1.tgz 673ms (cache miss)
+422 http fetch GET 200 https://registry.npmjs.org/math-intrinsics/-/math-intrinsics-1.1.0.tgz 700ms (cache miss)
+423 http fetch GET 200 https://registry.npmjs.org/has-symbols/-/has-symbols-1.1.0.tgz 730ms (cache miss)
+424 http fetch GET 200 https://registry.npmjs.org/run-async/-/run-async-4.0.6.tgz 750ms (cache miss)
+425 http fetch GET 200 https://registry.npmjs.org/@inquirer/external-editor/-/external-editor-2.0.3.tgz 752ms (cache miss)
+426 http fetch GET 200 https://registry.npmjs.org/gopd/-/gopd-1.2.0.tgz 749ms (cache miss)
+427 http fetch GET 200 https://registry.npmjs.org/@inquirer/search/-/search-4.1.3.tgz 764ms (cache miss)
+428 http fetch GET 200 https://registry.npmjs.org/get-proto/-/get-proto-1.0.1.tgz 785ms (cache miss)
+429 http fetch GET 200 https://registry.npmjs.org/mute-stream/-/mute-stream-3.0.0.tgz 793ms (cache miss)
+430 http fetch GET 200 https://registry.npmjs.org/@inquirer/number/-/number-4.0.7.tgz 827ms (cache miss)
+431 http fetch GET 200 https://registry.npmjs.org/es-object-atoms/-/es-object-atoms-1.1.1.tgz 826ms (cache miss)
+432 http fetch GET 200 https://registry.npmjs.org/es-define-property/-/es-define-property-1.0.1.tgz 826ms (cache miss)
+433 http fetch GET 200 https://registry.npmjs.org/@inquirer/select/-/select-5.0.7.tgz 842ms (cache miss)
+434 http fetch GET 200 https://registry.npmjs.org/has-tostringtag/-/has-tostringtag-1.0.2.tgz 841ms (cache miss)
+435 http fetch GET 200 https://registry.npmjs.org/@inquirer/input/-/input-5.0.7.tgz 900ms (cache miss)
+436 http fetch GET 200 https://registry.npmjs.org/delayed-stream/-/delayed-stream-1.0.0.tgz 898ms (cache miss)
+437 http fetch GET 200 https://registry.npmjs.org/asynckit/-/asynckit-0.4.0.tgz 943ms (cache miss)
+438 http fetch GET 200 https://registry.npmjs.org/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz 975ms (cache miss)
+439 http fetch GET 200 https://registry.npmjs.org/@inquirer/figures/-/figures-2.0.3.tgz 977ms (cache miss)
+440 http fetch GET 200 https://registry.npmjs.org/get-intrinsic/-/get-intrinsic-1.3.0.tgz 986ms (cache miss)
+441 http fetch GET 200 https://registry.npmjs.org/proxy-from-env/-/proxy-from-env-1.1.0.tgz 1000ms (cache miss)
+442 http fetch GET 200 https://registry.npmjs.org/hasown/-/hasown-2.0.2.tgz 1060ms (cache miss)
+443 http fetch GET 200 https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz 1061ms (cache miss)
+444 http fetch GET 200 https://registry.npmjs.org/@inquirer/prompts/-/prompts-8.2.1.tgz 1062ms (cache miss)
+445 http fetch GET 200 https://registry.npmjs.org/follow-redirects/-/follow-redirects-1.15.11.tgz 1062ms (cache miss)
+446 http fetch GET 200 https://registry.npmjs.org/@inquirer/type/-/type-4.0.3.tgz 1078ms (cache miss)
+447 http fetch GET 200 https://registry.npmjs.org/form-data/-/form-data-4.0.5.tgz 1096ms (cache miss)
+448 http fetch GET 200 https://registry.npmjs.org/dotenv/-/dotenv-17.3.1.tgz 1114ms (cache miss)
+449 http fetch GET 200 https://registry.npmjs.org/combined-stream/-/combined-stream-1.0.8.tgz 1151ms (cache miss)
+450 http fetch GET 200 https://registry.npmjs.org/commander/-/commander-14.0.3.tgz 1159ms (cache miss)
+451 http fetch GET 200 https://registry.npmjs.org/es-set-tostringtag/-/es-set-tostringtag-2.1.0.tgz 1161ms (cache miss)
+452 http fetch GET 200 https://registry.npmjs.org/zod/-/zod-4.3.6.tgz 1214ms (cache miss)
+453 http fetch GET 200 https://registry.npmjs.org/inquirer/-/inquirer-13.2.5.tgz 1254ms (cache miss)
+454 http fetch GET 200 https://registry.npmjs.org/@inquirer/core/-/core-11.1.4.tgz 1299ms (cache miss)
+455 http fetch GET 200 https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz 1413ms (cache miss)
+456 http fetch GET 200 https://registry.npmjs.org/axios/-/axios-1.13.5.tgz 1482ms (cache miss)
+457 http fetch GET 200 https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz 1614ms (cache miss)
+458 http fetch GET 200 https://registry.npmjs.org/@inquirer/ansi/-/ansi-2.0.3.tgz 1736ms (cache miss)
+459 http fetch GET 200 https://registry.npmjs.org/@inquirer/editor/-/editor-5.0.7.tgz 1766ms (cache miss)
+460 silly ADD node_modules/mime-db
+461 silly ADD node_modules/safer-buffer
+462 silly ADD node_modules/fast-string-truncated-width
+463 silly ADD node_modules/fast-string-width
+464 silly ADD node_modules/iconv-lite
+465 silly ADD node_modules/chardet
+466 silly ADD node_modules/@inquirer/external-editor
+467 silly ADD node_modules/@inquirer/select
+468 silly ADD node_modules/@inquirer/search
+469 silly ADD node_modules/@inquirer/rawlist
+470 silly ADD node_modules/@inquirer/password
+471 silly ADD node_modules/@inquirer/number
+472 silly ADD node_modules/@inquirer/input
+473 silly ADD node_modules/@inquirer/expand
+474 silly ADD node_modules/@inquirer/editor
+475 silly ADD node_modules/@inquirer/confirm
+476 silly ADD node_modules/@inquirer/checkbox
+477 silly ADD node_modules/signal-exit
+478 silly ADD node_modules/fast-wrap-ansi
+479 silly ADD node_modules/cli-width
+480 silly ADD node_modules/@inquirer/figures
+481 silly ADD node_modules/run-async
+482 silly ADD node_modules/mute-stream
+483 silly ADD node_modules/@inquirer/type
+484 silly ADD node_modules/@inquirer/prompts
+485 silly ADD node_modules/@inquirer/core
+486 silly ADD node_modules/@inquirer/ansi
+487 silly ADD node_modules/dunder-proto
+488 silly ADD node_modules/math-intrinsics
+489 silly ADD node_modules/has-symbols
+490 silly ADD node_modules/gopd
+491 silly ADD node_modules/get-proto
+492 silly ADD node_modules/function-bind
+493 silly ADD node_modules/es-object-atoms
+494 silly ADD node_modules/es-define-property
+495 silly ADD node_modules/call-bind-apply-helpers
+496 silly ADD node_modules/has-tostringtag
+497 silly ADD node_modules/get-intrinsic
+498 silly ADD node_modules/es-errors
+499 silly ADD node_modules/delayed-stream
+500 silly ADD node_modules/mime-types
+501 silly ADD node_modules/hasown
+502 silly ADD node_modules/es-set-tostringtag
+503 silly ADD node_modules/combined-stream
+504 silly ADD node_modules/asynckit
+505 silly ADD node_modules/proxy-from-env
+506 silly ADD node_modules/form-data
+507 silly ADD node_modules/follow-redirects
+508 silly ADD node_modules/zod
+509 silly ADD node_modules/inquirer
+510 silly ADD node_modules/dotenv
+511 silly ADD node_modules/commander
+512 silly ADD node_modules/axios
+513 verbose cwd /Users/pedroafonso/Documents/Projects/Personal/Rivendev/new-relic-jules
+514 verbose os Darwin 24.4.0
+515 verbose node v22.14.0
+516 verbose npm  v10.9.2
+517 notice
+517 notice New major version of npm available! 10.9.2 -> 11.10.0
+517 notice Changelog: https://github.com/npm/cli/releases/tag/v11.10.0
+517 notice To update run: npm install -g npm@11.10.0
+517 notice  { force: true, [Symbol(proc-log.meta)]: true }
+518 verbose exit 0
+519 info ok

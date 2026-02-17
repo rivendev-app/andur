@@ -1,0 +1,55 @@
+{
+  "name": "andur",
+  "version": "0.1.0",
+  "description": "Transform production logs into intelligent code fixes and Pull Requests.",
+  "main": "dist/index.js",
+  "bin": {
+    "andur": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "ts-node src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "observability",
+    "ai",
+    "logs",
+    "automation",
+    "devtool",
+    "newrelic",
+    "jules"
+  ],
+  "author": "Pedro Afonso",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rivendev-app/andur.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rivendev-app/andur/issues"
+  },
+  "homepage": "https://github.com/rivendev-app/andur#readme",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "devDependencies": {
+    "@types/chalk": "^2.2.4",
+    "@types/inquirer": "^9.0.9",
+    "@types/node": "^25.2.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "axios": "^1.13.5",
+    "chalk": "^4.1.2",
+    "commander": "^14.0.3",
+    "dotenv": "^17.3.1",
+    "inquirer": "^8.2.4",
+    "zod": "^4.3.6"
+  }
+}

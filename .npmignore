@@ -1,0 +1,21 @@
+# Source
+src/
+tsconfig.json
+
+# Internal/Private
+.gemini/
+brain/
+.git/
+.vscode/
+
+# Local data
+.andur-fixes.json
+.andur-usage.json
+.env
+andur.config.js
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

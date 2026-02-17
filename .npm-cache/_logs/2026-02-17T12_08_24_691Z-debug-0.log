@@ -1,0 +1,157 @@
+0 verbose cli /Users/pedroafonso/.nvm/versions/node/v22.14.0/bin/node /Users/pedroafonso/.nvm/versions/node/v22.14.0/bin/npm
+1 info using npm@10.9.2
+2 info using node@v22.14.0
+3 silly config load:file:/Users/pedroafonso/.nvm/versions/node/v22.14.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/pedroafonso/Documents/Projects/Personal/Rivendev/new-relic-jules/.npmrc
+5 silly config load:file:/Users/pedroafonso/.npmrc
+6 silly config load:file:/Users/pedroafonso/.nvm/versions/node/v22.14.0/etc/npmrc
+7 verbose title npm install @google/generative-ai
+8 verbose argv "install" "@google/generative-ai" "--cache" "./.npm-cache"
+9 verbose logfile logs-max:10 dir:/Users/pedroafonso/Documents/Projects/Personal/Rivendev/new-relic-jules/.npm-cache/_logs/2026-02-17T12_08_24_691Z-
+10 verbose logfile /Users/pedroafonso/Documents/Projects/Personal/Rivendev/new-relic-jules/.npm-cache/_logs/2026-02-17T12_08_24_691Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest @google/generative-ai@*
+15 silly packumentCache full:https://registry.npmjs.org/@google%2fgenerative-ai cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/@google%2fgenerative-ai 917ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/@google%2fgenerative-ai set size:undefined disposed:false
+18 silly placeDep ROOT @google/generative-ai@0.24.1 OK for: andur@0.1.0 want: *
+19 silly reify moves {}
+20 silly audit bulk request {
+20 silly audit   '@cspotcode/source-map-support': [ '0.8.1' ],
+20 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+20 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+20 silly audit   '@jridgewell/trace-mapping': [ '0.3.9' ],
+20 silly audit   '@tsconfig/node10': [ '1.0.12' ],
+20 silly audit   '@tsconfig/node12': [ '1.0.11' ],
+20 silly audit   '@tsconfig/node14': [ '1.0.3' ],
+20 silly audit   '@tsconfig/node16': [ '1.0.4' ],
+20 silly audit   '@types/chalk': [ '2.2.4' ],
+20 silly audit   '@types/inquirer': [ '9.0.9' ],
+20 silly audit   '@types/node': [ '25.2.3' ],
+20 silly audit   '@types/through': [ '0.0.33' ],
+20 silly audit   acorn: [ '8.15.0' ],
+20 silly audit   'acorn-walk': [ '8.3.4' ],
+20 silly audit   'ansi-escapes': [ '4.3.2' ],
+20 silly audit   'ansi-regex': [ '5.0.1' ],
+20 silly audit   'ansi-styles': [ '4.3.0' ],
+20 silly audit   arg: [ '4.1.3' ],
+20 silly audit   asynckit: [ '0.4.0' ],
+20 silly audit   axios: [ '1.13.5' ],
+20 silly audit   'base64-js': [ '1.5.1' ],
+20 silly audit   bl: [ '4.1.0' ],
+20 silly audit   buffer: [ '5.7.1' ],
+20 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+20 silly audit   chalk: [ '4.1.2' ],
+20 silly audit   chardet: [ '0.7.0' ],
+20 silly audit   'cli-cursor': [ '3.1.0' ],
+20 silly audit   'cli-spinners': [ '2.9.2' ],
+20 silly audit   'cli-width': [ '3.0.0' ],
+20 silly audit   clone: [ '1.0.4' ],
+20 silly audit   'color-convert': [ '2.0.1' ],
+20 silly audit   'color-name': [ '1.1.4' ],
+20 silly audit   'combined-stream': [ '1.0.8' ],
+20 silly audit   commander: [ '14.0.3' ],
+20 silly audit   'create-require': [ '1.1.1' ],
+20 silly audit   defaults: [ '1.0.4' ],
+20 silly audit   'delayed-stream': [ '1.0.0' ],
+20 silly audit   diff: [ '4.0.4' ],
+20 silly audit   dotenv: [ '17.3.1' ],
+20 silly audit   'dunder-proto': [ '1.0.1' ],
+20 silly audit   'emoji-regex': [ '8.0.0' ],
+20 silly audit   'es-define-property': [ '1.0.1' ],
+20 silly audit   'es-errors': [ '1.3.0' ],
+20 silly audit   'es-object-atoms': [ '1.1.1' ],
+20 silly audit   'es-set-tostringtag': [ '2.1.0' ],
+20 silly audit   'escape-string-regexp': [ '1.0.5' ],
+20 silly audit   'external-editor': [ '3.1.0' ],
+20 silly audit   figures: [ '3.2.0' ],
+20 silly audit   'follow-redirects': [ '1.15.11' ],
+20 silly audit   'form-data': [ '4.0.5' ],
+20 silly audit   'function-bind': [ '1.1.2' ],
+20 silly audit   'get-intrinsic': [ '1.3.0' ],
+20 silly audit   'get-proto': [ '1.0.1' ],
+20 silly audit   gopd: [ '1.2.0' ],
+20 silly audit   'has-flag': [ '4.0.0' ],
+20 silly audit   'has-symbols': [ '1.1.0' ],
+20 silly audit   'has-tostringtag': [ '1.0.2' ],
+20 silly audit   hasown: [ '2.0.2' ],
+20 silly audit   'iconv-lite': [ '0.4.24' ],
+20 silly audit   ieee754: [ '1.2.1' ],
+20 silly audit   inherits: [ '2.0.4' ],
+20 silly audit   inquirer: [ '8.2.4' ],
+20 silly audit   'is-fullwidth-code-point': [ '3.0.0' ],
+20 silly audit   'is-interactive': [ '1.0.0' ],
+20 silly audit   'is-unicode-supported': [ '0.1.0' ],
+20 silly audit   lodash: [ '4.17.23' ],
+20 silly audit   'log-symbols': [ '4.1.0' ],
+20 silly audit   'make-error': [ '1.3.6' ],
+20 silly audit   'math-intrinsics': [ '1.1.0' ],
+20 silly audit   'mime-db': [ '1.52.0' ],
+20 silly audit   'mime-types': [ '2.1.35' ],
+20 silly audit   'mimic-fn': [ '2.1.0' ],
+20 silly audit   'mute-stream': [ '0.0.8' ],
+20 silly audit   onetime: [ '5.1.2' ],
+20 silly audit   ora: [ '5.4.1' ],
+20 silly audit   'os-tmpdir': [ '1.0.2' ],
+20 silly audit   'proxy-from-env': [ '1.1.0' ],
+20 silly audit   'readable-stream': [ '3.6.2' ],
+20 silly audit   'restore-cursor': [ '3.1.0' ],
+20 silly audit   'run-async': [ '2.4.1' ],
+20 silly audit   rxjs: [ '7.8.2' ],
+20 silly audit   'safe-buffer': [ '5.2.1' ],
+20 silly audit   'safer-buffer': [ '2.1.2' ],
+20 silly audit   'signal-exit': [ '3.0.7' ],
+20 silly audit   string_decoder: [ '1.3.0' ],
+20 silly audit   'string-width': [ '4.2.3' ],
+20 silly audit   'strip-ansi': [ '6.0.1' ],
+20 silly audit   'supports-color': [ '7.2.0' ],
+20 silly audit   through: [ '2.3.8' ],
+20 silly audit   tmp: [ '0.0.33' ],
+20 silly audit   'ts-node': [ '10.9.2' ],
+20 silly audit   tslib: [ '2.8.1' ],
+20 silly audit   'type-fest': [ '0.21.3' ],
+20 silly audit   typescript: [ '5.9.3' ],
+20 silly audit   'undici-types': [ '7.16.0' ],
+20 silly audit   'util-deprecate': [ '1.0.2' ],
+20 silly audit   'v8-compile-cache-lib': [ '3.0.1' ],
+20 silly audit   wcwidth: [ '1.0.1' ],
+20 silly audit   'wrap-ansi': [ '7.0.0' ],
+20 silly audit   yn: [ '3.1.1' ],
+20 silly audit   zod: [ '4.3.6' ],
+20 silly audit   '@google/generative-ai': [ '0.24.1' ]
+20 silly audit }
+21 http cache @google/generative-ai@https://registry.npmjs.org/@google/generative-ai/-/generative-ai-0.24.1.tgz 0ms (cache hit)
+22 silly tarball no local data for @google/generative-ai@https://registry.npmjs.org/@google/generative-ai/-/generative-ai-0.24.1.tgz. Extracting by manifest.
+23 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 544ms
+24 silly audit report {
+24 silly audit report   tmp: [
+24 silly audit report     {
+24 silly audit report       id: 1109537,
+24 silly audit report       url: 'https://github.com/advisories/GHSA-52f5-9888-hmc6',
+24 silly audit report       title: 'tmp allows arbitrary temporary file / directory write via symbolic link `dir` parameter',
+24 silly audit report       severity: 'low',
+24 silly audit report       vulnerable_versions: '<=0.2.3',
+24 silly audit report       cwe: [Array],
+24 silly audit report       cvss: [Object]
+24 silly audit report     }
+24 silly audit report   ]
+24 silly audit report }
+25 silly packumentCache corgi:https://registry.npmjs.org/tmp cache-miss
+26 http fetch GET 200 https://registry.npmjs.org/tmp 258ms (cache revalidated)
+27 silly packumentCache corgi:https://registry.npmjs.org/tmp set size:23979 disposed:false
+28 silly packumentCache corgi:https://registry.npmjs.org/external-editor cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/@google/generative-ai/-/generative-ai-0.24.1.tgz 844ms (cache miss)
+30 http fetch GET 200 https://registry.npmjs.org/external-editor 403ms (cache revalidated)
+31 silly packumentCache corgi:https://registry.npmjs.org/external-editor set size:17808 disposed:false
+32 silly packumentCache corgi:https://registry.npmjs.org/inquirer cache-miss
+33 http fetch GET 200 https://registry.npmjs.org/inquirer 291ms (cache revalidated)
+34 silly packumentCache corgi:https://registry.npmjs.org/inquirer set size:258399 disposed:false
+35 silly ADD node_modules/@google/generative-ai
+36 verbose cwd /Users/pedroafonso/Documents/Projects/Personal/Rivendev/new-relic-jules
+37 verbose os Darwin 24.4.0
+38 verbose node v22.14.0
+39 verbose npm  v10.9.2
+40 verbose exit 0
+41 info ok
